@@ -3,6 +3,7 @@ title: "What Is Cover 3? Cover 3 Defense Explained for Players"
 description: "What is Cover 3? Three defenders split the deep field into thirds and four cover underneath. See it on a whiteboard, plus how to spot it before the snap."
 category: Coverages
 author: Zach Trainor
+last_modified_at: 2026-12-01
 ---
 
 What is Cover 3? It's a zone defense where three players split the deep part of the field into thirds and four players cover the short and middle zones underneath. It's one of the most common coverages a young quarterback will see, so it's the first one worth learning cold.
@@ -87,7 +88,7 @@ A quarterback who knows those two spots has an answer against Cover 3 on every s
 
 ## How to spot Cover 3 before the snap
 
-1. **Count the safeties.** One safety deep in the middle of the field (one high) means Cover 3 or Cover 1. Two high usually means something else.
+1. **Count the safeties.** One safety deep in the middle of the field (one high) means Cover 3 or Cover 1. Two high usually means a two-deep coverage like [Cover 2]({{ '/what-is-cover-2/' | relative_url }}).
 2. **Look at the corners.** In Cover 3 the corners usually line up off the receiver and back up at the snap instead of turning to run with him.
 3. **Look at the eyes.** In man coverage, defenders are looking at the receivers they're covering.
 4. **Use motion.** Send a receiver across the formation. If a defender runs with him, think man (Cover 1). If the defenders shift over and nobody follows him, think zone (Cover 3).
@@ -96,7 +97,7 @@ One warning: defenses disguise it. A defense can show two high safeties and spin
 
 ## Cover 3 vs Cover 1
 
-Both show one high safety, so they can look the same before the snap. The difference is what everyone else does. In Cover 1, every defender in coverage is following a receiver. In Cover 3, they're dropping to spots on the field. Motion and the defenders' eyes are the fastest way to tell them apart.
+Both show one high safety, so they can look the same before the snap. The difference is what everyone else does. In [Cover 1]({{ '/what-is-cover-1/' | relative_url }}), every defender in coverage is following a receiver. In Cover 3, they're dropping to spots on the field. Motion and the defenders' eyes are the fastest way to tell them apart.
 
 For the full picture of Cover 0 through Cover 6, read [Football Coverages Explained]({{ '/football-coverages-explained/' | relative_url }}). To test yourself right now, take the free [coverage quiz]({{ '/coverage-quiz/' | relative_url }}). Cover 3 is one of the four whiteboards.
 
@@ -112,6 +113,6 @@ Three: the free safety in the middle third and the two corners in the outside th
 
 ### What's the difference between Cover 2 and Cover 3?
 
-Cover 2 has two deep safeties splitting the field in half. Cover 3 has three deep defenders splitting it in thirds. Before the snap, Cover 2 usually shows two high safeties and Cover 3 usually shows one.
+[Cover 2]({{ '/what-is-cover-2/' | relative_url }}) has two deep safeties splitting the field in half. Cover 3 has three deep defenders splitting it in thirds. Before the snap, Cover 2 usually shows two high safeties and Cover 3 usually shows one.
 
 See it before the snap. Read & Rip teaches every coverage one picture at a time, then asks you to call it on every snap in Season Mode. Try Read & Rip free in any browser or on Google Play.

@@ -53,6 +53,8 @@ Search notes come from reading live Google results on 2026-10-22 (no paid keywor
 | 30 | Planned | B | what is cover 6 in football | what-is-cover-6 | Added 2026-11-01. Middling: matchquarters and steelersdepot rank, then beginner sites (footballnationusa, viqtorysports). The pillar covers it in one section; give it its own player-level page. | 2, 4, 7 |
 | 31 | Planned | C | what is a hot route in football | hot-route-football | Added 2026-11-01. Glossaries and Madden/CFB game guides dominate. Real football: the blitz tell and where the ball goes. | 9, 12 |
 | 32 | Planned | B | press vs off coverage | press-vs-off-coverage | Added 2026-11-01. Fairly open for a beginner page; results are NFL analysis and coaching-technique pages. What the corner's depth tells the QB before the snap. | 2, 8, 13 |
+| 33 | Planned | B | cover 2 vs cover 3 | cover-2-vs-cover-3 | Added 2026-12-01 (monthly SEO review). Top results are a news-site explainer, a team-app blog, an old Bleacher Report piece and Madden guides; none shows both on one whiteboard with the pre-snap tells side by side. Short comparison page; link both coverage articles instead of repeating them. | 3, 4, 10 |
+| 34 | Planned | A | mike will sam linebacker | mike-will-sam-linebackers | Added 2026-12-01. Our coverage diagrams label linebackers W, M and S, and parents don't know what that means. Results are NFL team pages, Wikipedia and a coach-only vIQtory page. Plain who-lines-up-where page for parents and new players; only what is certain. | 14, 15, 2 |
 
 ## Rules for every article
 

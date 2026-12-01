@@ -3,6 +3,7 @@ title: "What Is Cover 1? Man Coverage With One Safety Deep"
 description: "What is Cover 1? Every receiver has a man on him and one safety guards the deep middle. See it on a whiteboard and learn to spot it before the snap."
 category: Coverages
 author: Zach Trainor
+last_modified_at: 2026-12-01
 ---
 
 What is Cover 1? It's man coverage with one free safety deep in the middle of the field: every receiver has a defender on him, and that one safety helps over the top. If Cover 3 is the zone you'll see most, Cover 1 is the man coverage you'll see most, so a young quarterback has to know both cold.
@@ -75,7 +76,7 @@ The trade is simple: every defender is on an island. If a receiver beats his man
 
 ## What to look for before the snap
 
-1. **Count the safeties.** One safety deep in the middle (one high) means Cover 1 or Cover 3. That alone doesn't tell you which.
+1. **Count the safeties.** One safety deep in the middle (one high) means Cover 1 or Cover 3. That alone doesn't tell you which. Two high safeties point away from Cover 1, toward a two-deep coverage like [Cover 2]({{ '/what-is-cover-2/' | relative_url }}).
 2. **Use motion.** Send a receiver across the formation. If a defender runs across with him, think man, which with one high safety points to Cover 1. If nobody follows and the defense just shifts, think zone (Cover 3).
 3. **Watch the defenders' eyes and alignment.** Man defenders usually line up tight on their receiver and stare at him. Zone defenders line up deeper and look at the quarterback.
 4. **Count the box.** If the second safety has walked down near the line, one more defender is up close to rush or rob. Know who is free.
