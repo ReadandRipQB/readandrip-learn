@@ -3,7 +3,7 @@ title: "What Is the A Gap? The A, B, C and D Gaps in Football"
 description: "The A gap is between the center and a guard. See the A, B, C and D gaps on one diagram, who fills each one and what to look for before the snap."
 category: Football basics
 author: Zach Trainor
-last_modified_at: 2026-11-03
+last_modified_at: 2027-01-01
 ---
 
 If you've been around a youth practice, you've heard a coach yell "fit your gap" a hundred times. Most kids nod. Plenty of them couldn't tell you where their gap actually is.
@@ -84,7 +84,7 @@ That's why formation matters before the snap. The offense can create a gap the d
 ## What to look for before the snap
 
 - **Find the tight end.** The side he lines up on is the side with the extra gap.
-- **Count the box.** Compare the defenders close to the line with the number of blockers the offense has. If the defense has more players in the box than the offense can block, someone is coming free on a run.
+- **Count the box.** Compare the defenders close to the line with the number of blockers the offense has. If the defense has more players in the box than the offense can block, someone is coming free on a run. A safety walking down into the box also means one fewer defender deep: two high becomes one high, like Cover 1 or Cover 3. The free [coverage quiz]({{ '/coverage-quiz/' | relative_url }}) puts those looks on the board.
 - **Watch the linebackers.** Where a linebacker lines up often tells you which gap he's thinking about first.
 - **Look for late movement.** A linebacker sliding over or a safety walking down late usually means the defense just noticed a gap it was short in.
 
@@ -103,6 +103,14 @@ With five offensive linemen and no tight end, there are six: an A, B and C gap o
 ### Which gap is the A gap?
 
 The A gap is between the center and the guard, on either side. It's the shortest path to the quarterback, which is why pressure through the A gap gets home so fast.
+
+### What is the B gap in football?
+
+The B gap is between the guard and the tackle, on either side of the line. A defensive lineman lined up on the guard's outside shoulder, the 3 technique, is usually the B-gap player.
+
+### What is the C gap in football?
+
+The C gap is just outside the tackle: between the tackle and the tight end, or outside the tackle when there's no tight end on that side.
 
 ### What is a 3 technique?
 

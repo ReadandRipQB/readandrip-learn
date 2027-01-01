@@ -3,6 +3,7 @@ title: "What Is Cover 2? Cover 2 Defense Explained for Players"
 description: "What is Cover 2? Two safeties split the deep field in half and the Mike runs the deep middle. See it on a whiteboard, find the holes, spot it pre-snap."
 category: Coverages
 author: Zach Trainor
+last_modified_at: 2027-01-01
 ---
 
 What is Cover 2? It's a zone defense where two safeties split the deep part of the field in half, the Mike runs the deep middle between them, and four defenders cover the short zones underneath. If you can see Cover 2 before the snap, you already know where the two best throws on the field are.
@@ -91,7 +92,7 @@ Cover 2 has two holes:
 1. **Count the safeties.** Two safeties deep and level with each other is your first sign. Two high usually means Cover 2, Cover 4 or Cover 6.
 2. **Look at the corners.** In Cover 2 the corners are usually close to the line, outside the receiver, with their eyes on the quarterback. They want to push the receiver inside and sit in the flat.
 3. **Look at the safety depth.** Cover 2 safeties are usually a little deeper and wider than Quarters safeties, because each one owns half the field.
-4. **Use motion.** Send a receiver across. If nobody runs with him and the defense just shifts, think zone.
+4. **Use motion.** Send a receiver across. If nobody runs with him and the defense just shifts, think zone. If a defender runs across with him, think man coverage instead. [What is Cover 1?]({{ '/what-is-cover-1/' | relative_url }}) shows how to read man.
 
 Defenses disguise this. A defense can show two high and rotate to one high at the snap. Your pre-snap read tells you where to look. The snap tells you if you were right.
 
